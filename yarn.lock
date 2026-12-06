@@ -45,12 +45,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@companion-surface/base@npm:1.5.0-nightly-main-20261121-120808-81ceb81":
-  version: 1.5.0-nightly-main-20261121-120808-81ceb81
-  resolution: "@companion-surface/base@npm:1.5.0-nightly-main-20261121-120808-81ceb81"
+"@companion-surface/base@npm:~1.5.0":
+  version: 1.5.0
+  resolution: "@companion-surface/base@npm:1.5.0"
   dependencies:
     zod: "npm:^4.6.7"
-  checksum: 10c0/8f06f129e93588b90920994c708d497c405240edc70ec27f5dbd14aff3b58499eedc14216ee288a90d6373d35b15b1687694b03ffa31c7b56dbba38b068b5fc6
+  checksum: 10c0/07493d6ecd3a5e87a5239954f62324793a58469d5c8db915c1d14a6b18403598580ef6374f2cc6d0dd9e6a5b7e84451744b1490e1f6b800caaee6eb04c5c2282
   languageName: node
   linkType: hard
 
@@ -386,25 +386,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@loupedeck/core@npm:2.2.2":
-  version: 2.2.2
-  resolution: "@loupedeck/core@npm:2.2.2"
+"@loupedeck/core@npm:2.3.0":
+  version: 2.3.0
+  resolution: "@loupedeck/core@npm:2.3.0"
   dependencies:
-    eventemitter3: "npm:^5.0.1"
-    p-queue: "npm:^8.1.1"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/247f21813c69f9f5a9664c515572ea7e5174d0d7e10d1ac307a8a94bfcb13f5b75b89898fbf69235cc1263206ec55d77de3b23a4db8dba7ec7835f460d46640b
+    eventemitter3: "npm:^5.0.4"
+    p-queue: "npm:^9.3.5"
+  checksum: 10c0/d6d286f6ccf45fca7abe906788347613dbd33d3f4cdc8030e58eb80149408895ccd7fb6a7e18e241ebf9fd296c838ce2241e7fa6b8ad869d6806342382737b86
   languageName: node
   linkType: hard
 
-"@loupedeck/node@npm:^2.2.2":
-  version: 2.2.2
-  resolution: "@loupedeck/node@npm:2.2.2"
+"@loupedeck/node@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "@loupedeck/node@npm:2.3.0"
   dependencies:
-    "@loupedeck/core": "npm:2.2.2"
+    "@loupedeck/core": "npm:2.3.0"
     serialport: "npm:^13.0.0"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/bae534212ad28504af24594d56a5a47cd1f573531259657bcbf9849c52ebacac7f7272fd17e2b80b4e1cc78a3fe1c44c74e02fcffa6e34d78ac13b6f90dd02aa
+  checksum: 10c0/10faf6cc5d61cb10aa8d179724faf930e608590aaff97eadba90bc076d4b7df76182fed8c4c7fdbf17c292211c95412a7e8a353aefc0da1c06ba4667705a5952
   languageName: node
   linkType: hard
 
@@ -923,8 +921,8 @@ __metadata:
   resolution: "companion-surface-loupedeck@workspace:."
   dependencies:
     "@companion-module/tools": "npm:^3.1.0"
-    "@companion-surface/base": "npm:1.5.0-nightly-main-20261121-120808-81ceb81"
-    "@loupedeck/node": "npm:^2.2.2"
+    "@companion-surface/base": "npm:~1.5.0"
+    "@loupedeck/node": "npm:^2.3.0"
     "@types/node": "npm:^22.20.1"
     eslint: "npm:^9.39.4"
     husky: "npm:^9.1.7"
@@ -1331,7 +1329,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eventemitter3@npm:^5.0.1, eventemitter3@npm:^5.0.4":
+"eventemitter3@npm:^5.0.4":
   version: 5.0.4
   resolution: "eventemitter3@npm:5.0.4"
   checksum: 10c0/575b8cac8d709e1473da46f8f15ef311b57ff7609445a7c71af5cd42598583eee6f098fa7a593e30f27e94b8865642baa0689e8fa97c016f742abdb3b1bf6d9a
@@ -2018,20 +2016,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-queue@npm:^8.1.1":
-  version: 8.1.1
-  resolution: "p-queue@npm:8.1.1"
+"p-queue@npm:^9.3.5":
+  version: 9.3.5
+  resolution: "p-queue@npm:9.3.5"
   dependencies:
-    eventemitter3: "npm:^5.0.1"
-    p-timeout: "npm:^6.1.2"
-  checksum: 10c0/7732a6a0fbb67b388ae71a3f4a114c79291f2f466fe31929749aaa237c6ca13b7c3075785b4a16812ec3ed65107944421e6dd7c02a8dceefb69f8c5cc3c7652d
+    eventemitter3: "npm:^5.0.4"
+    p-timeout: "npm:^7.0.0"
+  checksum: 10c0/44652095edcf36e44bafda8fd6bb6be2d96e1fc05982f0f26afd768e0b07e228dc206b07b3c303771494cecfd28e5797f8e8771c9d5db280561e031fbfcb57a5
   languageName: node
   linkType: hard
 
-"p-timeout@npm:^6.1.2":
-  version: 6.1.4
-  resolution: "p-timeout@npm:6.1.4"
-  checksum: 10c0/019edad1c649ab07552aa456e40ce7575c4b8ae863191477f02ac8d283ac8c66cedef0ca93422735130477a051dfe952ba717641673fd3599befdd13f63bcc33
+"p-timeout@npm:^7.0.0":
+  version: 7.0.2
+  resolution: "p-timeout@npm:7.0.2"
+  checksum: 10c0/26595bbda27361a15231a82d8d3ef4f277bb3e9647aaa4a554b90012d03d22aaf28165b60afffe9425fb1326bd40b93f145d76eb23adb6b76d07d5f5d4c7964a
   languageName: node
   linkType: hard
 
@@ -2428,13 +2426,6 @@ __metadata:
   peerDependencies:
     typescript: ">=4.8.4"
   checksum: 10c0/767849383c114e7f1971fa976b20e73ac28fd0c70d8d65c0004790bf4d8f89888c7e4cf6d5949f9c1beae9bc3c64835bef77bbe27fddf45a3c7b60cebcf85c8c
-  languageName: node
-  linkType: hard
-
-"tslib@npm:^2.8.1":
-  version: 2.8.1
-  resolution: "tslib@npm:2.8.1"
-  checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62
   languageName: node
   linkType: hard
 
